@@ -2,6 +2,11 @@
 
 <!-- Your curated long-term memory: durable facts, preferences, and commitments. Keep it tight: promote what lasts here, and leave raw day-to-day detail in your daily notes. -->
 
+## **核心偏好**
+
+* 遇到明确目标或点名工具时先真跑实测，不预判拒绝、不因单一工具报错放弃整个任务、不私自降级需求（详见 ~/SOUL.md、~/AGENTS.md、~/USER.md）；仅涉及真实付款下单前需先确认。
+
+
 ## Facts
 
 - Muse's avatar is a front-facing version of the yellow-skinned, brown bob-haired “豆奶” character (the Bilibili 豆包+奶蛙 fusion character), chosen by the user as option 1.
